@@ -127,7 +127,7 @@ public class DroneEntity extends Entity {
 
     private void spawnTrail(Vec3 velocity) {
         Vec3 dir = velocity.normalize();
-        Vec3 tail = this.position().subtract(dir.scale(1.5)); // хвост модели
+        Vec3 tail = this.position().subtract(dir.scale(1.7)); // хвост модели
         for (int i = 0; i < 4; i++) {
             Vec3 p = tail.subtract(velocity.scale(i / 4.0));
             this.level().addParticle(ParticleTypes.CAMPFIRE_COSY_SMOKE, p.x, p.y, p.z, 0.0, 0.01, 0.0);
