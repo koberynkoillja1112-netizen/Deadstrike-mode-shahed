@@ -166,7 +166,6 @@ public class DroneEntity extends Entity {
         }
     }
 
-    @Override public boolean shouldRenderAtSqrtDistance(double distance) { return true; }
     @Override public boolean isPickable() { return false; }
     @Override public boolean isAttackable() { return false; }
     @Override protected void defineSynchedData() { this.entityData.define(START_ANGLE, Float.NaN); }
